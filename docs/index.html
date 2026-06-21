@@ -18,9 +18,9 @@
 
     <div class="nav-center">
         <ul class="nav-links">
-            <li><a href="#problem">Características</a></li>
-            <li><a href="#who">Para padres</a></li>
-            <li><a href="#who">Instituciones</a></li>
+            <li><a href="#features">Características</a></li>
+            <li><a href="#parents">Para padres</a></li>
+            <li><a href="#institutions">Instituciones</a></li>
             <li><a href="#how">Cómo funciona</a></li>
             <li><a href="#pricing">Precios</a></li>
             <li><a href="#contact">Contáctanos</a></li>
@@ -265,7 +265,7 @@
 
 </section>
 
-<section class="everything">
+<section class="everything" id="features">
 
     <h2>
         Todo lo que necesitas en un solo lugar
@@ -311,6 +311,79 @@
 
     </div>
 
+    <div class="gallery-grid">
+        <div class="gallery-card">
+            <img src="assets/images/asset01.jpeg" alt="TherapyConnect - Vista 1" />
+        </div>
+        <div class="gallery-card">
+            <img src="assets/images/asset02.jpeg" alt="TherapyConnect - Vista 2" />
+        </div>
+        <div class="gallery-card">
+            <img src="assets/images/asset03.jpeg" alt="TherapyConnect - Vista 3" />
+        </div>
+        <div class="gallery-card">
+            <img src="assets/images/asset04.jpeg" alt="TherapyConnect - Vista 4" />
+        </div>
+    </div>
+
+    <div class="video-wrapper everything-video">
+        <iframe src="https://www.youtube.com/embed/hflH_ne59Gw?si=yH63VyRghyyusAbW" title="TherapyConnect - Características" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+</section>
+
+<section class="who" id="who">
+    <h2>¿Para quién es?</h2>
+    <p class="subtitle">
+        Diseñado para familias e instituciones terapéuticas con soluciones adaptadas.
+    </p>
+
+    <div class="who-grid">
+        <div class="who-card" id="parents">
+            <h3>Para padres</h3>
+            <p>Sigue el proceso de tu hijo con actualizaciones en tiempo real y comunicación clara.</p>
+            <ul>
+                <li>Recibe instrucciones claras del terapeuta</li>
+                <li>Accede al progreso en tiempo real</li>
+                <li>Agenda citas fácilmente</li>
+                <li>Comunícate directo con el equipo</li>
+            </ul>
+        </div>
+
+        <div class="who-card" id="institutions">
+            <h3>Para instituciones terapéuticas</h3>
+            <p>Optimiza tu operación con herramientas de agenda, historia clínica y comunicación.</p>
+            <ul>
+                <li>Gestiona horarios sin conflictos</li>
+                <li>Registra sesiones por paciente</li>
+                <li>Monitorea avances de forma eficiente</li>
+                <li>Mantén documentación segura</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="how" id="how">
+    <h2>¿Cómo funciona?</h2>
+    <p class="subtitle">Tres pasos simples para comenzar con TherapyConnect.</p>
+
+    <div class="how-steps">
+        <div class="how-step">
+            <span class="how-num">1</span>
+            <h3>Regístrate en minutos</h3>
+            <p>Crea tu cuenta y configura el perfil del niño.</p>
+        </div>
+        <div class="how-step">
+            <span class="how-num">2</span>
+            <h3>Conecta con tu institución</h3>
+            <p>Accede a sesiones, agenda y recursos educativos.</p>
+        </div>
+        <div class="how-step">
+            <span class="how-num">3</span>
+            <h3>Acompaña el desarrollo</h3>
+            <p>Revisa reportes y refuerza habilidades en casa.</p>
+        </div>
+    </div>
 </section>
 
 <section class="pricing" id="pricing">
@@ -405,7 +478,7 @@
 
         <div class="member-card">
             <div class="member-avatar">
-                <img src="images/sebasthian.png" alt="Sebasthian Conde Huashuayo" />
+                <img src="assets/images/sebastian.png" alt="Sebasthian Conde Huashuayo" />
             </div>
             <p class="member-name">Sebasthian Conde Huashuayo</p>
             <span class="member-role">Desarrollo Backend</span>
@@ -444,12 +517,37 @@
 
     </div>
 </section>
-<div id="youtube" class="demo-section">
+<section class="demo-section" id="demo">
+    <h2>Conoce TherapyConnect</h2>
+    <p class="subtitle">Mira cómo nuestra plataforma conecta familias y profesionales.</p>
     <div class="video-wrapper">
-        <iframe width="1667" height="799" src="https://www.youtube.com/embed/wgyohc1JNio" title="upc pre 202610 1asi0729  11913   TherapyConnect  expo  av1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/KZBOxautwXc?si=EmudCxXfbqX6UbIx" title="TherapyConnect - Demo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
-</div>
-    <footer>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contáctanos</h2>
+    <p class="subtitle">Estamos aquí para ayudarte. Escríbenos y te responderemos pronto.</p>
+
+    <form class="contact-form" id="contactForm">
+        <div class="form-group">
+            <label for="contactName">Nombre</label>
+            <input type="text" id="contactName" name="name" required placeholder="Tu nombre" />
+        </div>
+        <div class="form-group">
+            <label for="contactEmail">Correo</label>
+            <input type="email" id="contactEmail" name="email" required placeholder="tu@correo.com" />
+        </div>
+        <div class="form-group">
+            <label for="contactMessage">Mensaje</label>
+            <textarea id="contactMessage" name="message" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea>
+        </div>
+        <button type="submit" class="btn-primary contact-submit">Enviar mensaje</button>
+        <p class="form-success" id="formSuccess" hidden>¡Gracias! Tu mensaje ha sido enviado.</p>
+    </form>
+</section>
+
+<footer>
 
     <div class="footer-top">
 
@@ -477,5 +575,6 @@
 
 </footer>
 
+<script src="assets/scripts/script.js"></script>
 </body>
 </html>

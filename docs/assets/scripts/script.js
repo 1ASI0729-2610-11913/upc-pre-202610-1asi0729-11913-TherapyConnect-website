@@ -262,3 +262,38 @@ function setLanguage(lang) {
 if (langSwitchTop) langSwitchTop.addEventListener('change', (e) => setLanguage(e.target.value));
 
 setLanguage('es');
+
+const contactForm = document.getElementById('contactForm');
+const formSuccess = document.getElementById('formSuccess');
+
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const message = document.getElementById('contactMessage').value.trim();
+
+        const subject = encodeURIComponent(`Contacto TherapyConnect - ${name}`);
+        const body = encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\n\n${message}`);
+        window.location.href = `mailto:therapyconnect@upc.edu.pe?subject=${subject}&body=${body}`;
+
+        if (formSuccess) {
+            formSuccess.hidden = false;
+            contactForm.reset();
+        }
+    });
+}
+
+document.querySelectorAll('.nav-links a[href^="#"]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+        const targetId = link.getAttribute('href');
+        if (!targetId || targetId === '#') return;
+
+        const target = document.querySelector(targetId);
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+});
